@@ -8,6 +8,8 @@
 .section{border-top:1px solid var(--line);padding:40px 0 44px}.section h2{font-size:clamp(1.9rem,4vw,2.65rem);line-height:1.25}.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:24px;border-block:1px solid var(--line)}article{padding:18px 16px 22px 0;min-width:0}html[dir=rtl] article{padding:18px 0 22px 16px}article+article{border-inline-start:1px solid var(--line);padding-inline-start:18px}html[dir=rtl] article+article{padding-inline-start:18px}article b{display:block;font-size:12px;color:var(--accent);margin-bottom:9px}h3{font-size:1.12rem;margin-bottom:5px;line-height:1.35}article p{font-size:.93rem;color:var(--muted)}footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:23px 0 35px;color:var(--muted);font-size:.88rem}footer div{display:flex;gap:20px}footer a{font-weight:750}
 @media(max-width:720px){.wrap{width:calc(100% - 36px)}nav{min-height:66px;gap:12px}.menu{gap:12px}.menu .work-link{display:none}.hero{grid-template-columns:1fr;gap:28px;padding:38px 0}.art{min-height:245px}.art svg{max-height:340px}h1{margin-bottom:15px}.work{grid-template-columns:1fr}article,html[dir=rtl] article{padding:15px 0}article+article,html[dir=rtl] article+article{border-inline-start:0;border-top:1px solid var(--line);padding-inline-start:0}.section{padding:29px 0}.locale{min-height:42px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.art.game{display:block;padding:23px 28px;min-height:390px;background-color:#ead5e3;background-image:linear-gradient(to right,#6b496514 1px,transparent 1px),linear-gradient(to bottom,#6b496514 1px,transparent 1px);background-size:26px 26px;border:1px solid #d6bed1;color:#2a202b}.game-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:3px;gap:10px}.game-head .kicker{margin:0}.game-mark{border:1px solid #a984a0;border-radius:99px;line-height:1;padding:6px 8px;font-size:.65rem;font-weight:850;white-space:nowrap}.game h2{font-size:clamp(1.55rem,3vw,2.05rem);line-height:1.25}.game-status{font-size:.86rem;color:#493749;min-height:2.5em;margin:7px 0 5px;line-height:1.45}.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,224px);gap:7px;margin:10px auto 14px;direction:ltr;position:relative}.tile{appearance:none;display:grid;place-items:center;min-height:44px;aspect-ratio:1;background:#f9eef5;border:1px solid #b79ab2;border-radius:9px;color:#50364d;font:700 1em system-ui,sans-serif;padding:0;cursor:pointer}.tile:disabled{cursor:default;opacity:1}.board[data-state="play"] .tile:hover{background:#f4dfef;border-color:#6f4768}.tile.lit,.board[data-state="play"] .tile.good{background:#faad72;color:#2a202b;border-color:#754426;box-shadow:inset 0 0 0 2px #ffd6b5}.tile.missed{background:#693f65;color:#fff}.win{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#2a202b;color:#fff;border-radius:10px;border:2px solid #fbb57d}.win[hidden]{display:none}.win b{font-size:clamp(3.5rem,7vw,5rem);color:#fbb57d;line-height:1}.win span{font-size:.82rem;font-weight:750;margin-top:7px}.game-controls{display:flex;justify-content:center}.start-game{border:0;background:#2a202b;color:#fff;min-height:44px;padding:8px 20px;border-radius:7px;font:700 .86rem system-ui,sans-serif;cursor:pointer}.start-game:hover{background:#553952}.start-game:disabled{cursor:wait;background:#695668}.game-noscript{font-size:.8rem;margin-top:5px}@media(max-width:720px){.art.game{padding:18px 21px;min-height:0}.board{width:min(100%,205px)}}
+
 </style>
 </head>
 <body><a class="skip" href="#main" data-ar="انتقل إلى المحتوى" data-en="Skip to content">انتقل إلى المحتوى</a>
@@ -18,7 +20,7 @@
 <h1 id="name" data-ar="ساره اليحيى" data-en="Sarah Alyahya">ساره اليحيى</h1>
 <p class="intro" data-ar="أبني مشاريع مستقلة في الأتمتة وتحليل البيانات، وأحوّل الأفكار إلى أدوات وتجارب ويب قابلة للاستخدام." data-en="I build independent projects in automation and data analysis, and turn ideas into tools and web experiences.">أبني مشاريع مستقلة في الأتمتة وتحليل البيانات، وأحوّل الأفكار إلى أدوات وتجارب ويب قابلة للاستخدام.</p>
 <a class="cta" href="https://innovative-everything-178834.framer.app/"><span data-ar="عرض البورتفوليو" data-en="View portfolio">عرض البورتفوليو</span><span aria-hidden="true">↗</span></a>
-</div><div class="art" aria-hidden="true"><svg viewBox="0 0 420 350" preserveAspectRatio="xMidYMid slice"><defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#B18DA8" stroke-width="1" fill="none"/></pattern></defs><path fill="url(#grid)" d="M0 0h420v350H0z"/><path d="M22 286h54v-57h57v-57h57v-57h57V59h57v-57h57v57h-57v57h-57v57h-57v57h-57v57H76v57H22z" fill="#593650"/><circle cx="302" cy="230" r="66" fill="#FBB57D"/><path d="M267 229h70M302 194v70" stroke="#382535" stroke-width="2"/><circle cx="302" cy="230" r="8" fill="#382535"/><path d="M364 94h31v31h-31zM45 104h31v31H45z" fill="#fff6f4"/></svg><span class="art-label">SA / 01</span></div>
+</div><section class="art game" aria-labelledby="game-title"><div class="game-head"><p class="kicker" data-ar="لعبة قصيرة" data-en="MINI GAME">لعبة قصيرة</p><span class="game-mark" aria-hidden="true">SA / 01</span></div><h2 id="game-title" data-ar="تحدّي ساره" data-en="Sarah’s sequence">تحدّي ساره</h2><p class="game-status" id="game-status" role="status">شاهدي أيّ ٣ مربعات تضيء، ثم أعيدي الترتيب.</p><div class="board" id="sarah-board" data-state="idle" role="group" aria-label="مربعات اللعبة"><button class="tile" type="button" aria-label="المربع 1" disabled>1</button><button class="tile" type="button" aria-label="المربع 2" disabled>2</button><button class="tile" type="button" aria-label="المربع 3" disabled>3</button><button class="tile" type="button" aria-label="المربع 4" disabled>4</button><button class="tile" type="button" aria-label="المربع 5" disabled>5</button><button class="tile" type="button" aria-label="المربع 6" disabled>6</button><button class="tile" type="button" aria-label="المربع 7" disabled>7</button><button class="tile" type="button" aria-label="المربع 8" disabled>8</button><button class="tile" type="button" aria-label="المربع 9" disabled>9</button><div class="win" id="game-win" aria-hidden="true" hidden><b>SA</b><span data-ar="ذاكرتك قوية!" data-en="Nice memory!">ذاكرتك قوية!</span></div></div><div class="game-controls"><button type="button" class="start-game" id="game-start">ابدئي</button></div><noscript><p class="game-noscript">اللعبة تعمل عند تفعيل JavaScript.</p></noscript></section>
 </section>
 <section class="section" id="work"><p class="kicker" data-ar="أعمال مختارة" data-en="SELECTED WORK">أعمال مختارة</p><h2 data-ar="من مشاريعي" data-en="What I’ve built">من مشاريعي</h2>
 <div class="work"><article><b>01 / Python + n8n</b><h3 data-ar="بوت تيليجرام للوسائط" data-en="Telegram media bot">بوت تيليجرام للوسائط</h3><p data-ar="بوت يستقبل رابط المنشور ويرسل الملف داخل تيليجرام." data-en="A bot that accepts a post link and sends the file back in Telegram.">بوت يستقبل رابط المنشور ويرسل الملف داخل تيليجرام.</p></article>
@@ -28,5 +30,47 @@
 <footer class="wrap" id="connect"><span data-ar="ساره اليحيى · الرياض" data-en="Sarah Alyahya · Riyadh">ساره اليحيى · الرياض</span><div><a href="https://www.linkedin.com/in/sarah-alyahya-8a930a258">LinkedIn</a><a href="https://x.com/sarah__irl" aria-label="X">X</a></div></footer>
 <script>
 (()=>{const root=document.documentElement,button=document.getElementById('locale'),nav=document.querySelector('nav');const labels=[...document.querySelectorAll('[data-ar][data-en]')];function set(lang){const en=lang==='en';root.lang=en?'en':'ar';root.dir=en?'ltr':'rtl';labels.forEach(node=>node.textContent=en?node.dataset.en:node.dataset.ar);nav.setAttribute('aria-label',en?'Primary navigation':'القائمة الرئيسية');button.textContent=en?'العربية':'English';button.lang=en?'ar':'en';button.setAttribute('aria-label',en?'التبديل إلى العربية':'Switch to English');try{localStorage.setItem('sarah-page-language',root.lang)}catch{}}let pref;try{pref=localStorage.getItem('sarah-page-language')}catch{}set(pref==='en'?'en':'ar');button.addEventListener('click',()=>set(root.lang==='ar'?'en':'ar'));})();
+</script>
+<script>
+(() => {
+ const root=document.documentElement, toggle=document.getElementById('locale'), board=document.getElementById('sarah-board');
+ const tiles=[...board.querySelectorAll('button')], start=document.getElementById('game-start'), status=document.getElementById('game-status'), win=document.getElementById('game-win');
+ let phase='idle', pattern=[], index=0, lit=-1, announcing=false;
+ const english=()=>root.lang==='en';
+ const pick=(en,ar)=>english()?en:ar;
+ const arNum=n=>['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'][n]??String(n);
+ function render(){
+  board.dataset.state=phase;
+  board.setAttribute('aria-label',pick('Nine numbered game tiles','تسعة مربعات مرقّمة'));
+  tiles.forEach((t,i)=>{t.disabled=phase!=='play';t.setAttribute('aria-label',pick('Tile '+(i+1),'المربع '+arNum(i+1)));});
+  start.disabled=phase==='show';
+  start.textContent=phase==='idle'?pick('Start','ابدئي'):phase==='show'?pick('Watch the tiles','راقبي المربعات'):phase==='play'?pick('Restart','ابدئي من جديد'):pick('Play again','جرّبي مرة ثانية');
+  win.hidden=phase!=='won';
+  status.textContent=phase==='idle'?pick('Watch three tiles light up, then repeat the sequence.','احفظي ترتيب ٣ مربعات تضيء، ثم اضغطي عليها بنفس الترتيب.'):phase==='show'?(announcing&&lit>=0?pick('Watch: tile '+(lit+1),'راقبي: المربع '+arNum(lit+1)):pick('Watch the sequence.','راقبي الترتيب.')):phase==='play'?pick('Your turn: '+index+' of 3 correct.','دورك: '+arNum(index)+' من ٣ صحيحة.'):phase==='lost'?pick('Not quite. Try a new sequence!','مو نفس الترتيب. جرّبي تسلسل ثاني!'):pick('You unlocked my initials!','عرفتِ الترتيب وطلّعتي حروف اسمي!');
+ }
+ const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+ async function run(){
+  if(phase==='show') return;
+  const keyboard=document.activeElement===start&&start.matches(':focus-visible');
+  pattern=[]; while(pattern.length<3){const n=Math.floor(Math.random()*tiles.length);if(!pattern.includes(n))pattern.push(n);}
+  index=0;phase='show';announcing=false;tiles.forEach(t=>t.classList.remove('lit','good','missed'));render();
+  await pause(270);
+  for(const tile of pattern){
+   announcing=true;lit=tile;tiles[tile].classList.add('lit');render();
+   await pause(610);
+   tiles[tile].classList.remove('lit');announcing=false;
+   await pause(230);
+  }
+  phase='play';lit=-1;render();if(keyboard)tiles[0].focus();
+ }
+ function play(i){
+  if(phase!=='play')return;
+  if(i!==pattern[index]){tiles[i].classList.add('missed');phase='lost';render();start.focus({preventScroll:true});return;}
+  tiles[i].classList.add('good');
+  if(++index===pattern.length){phase='won';render();start.focus({preventScroll:true});}else render();
+ }
+ start.addEventListener('click',run);tiles.forEach((t,i)=>t.addEventListener('click',()=>play(i)));
+ toggle.addEventListener('click',render);render();
+})();
 </script>
 </body></html>
